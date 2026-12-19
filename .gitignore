@@ -1,0 +1,14 @@
+# Dependencies (installed by npm install, never committed)
+node_modules/
+
+# Build output (Vercel builds from source)
+build/
+dist/
+
+# Local environment and tooling
+.env
+.env.*
+!.env.example
+.vercel/
+.DS_Store
+*.log
